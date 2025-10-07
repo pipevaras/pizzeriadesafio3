@@ -1,0 +1,83 @@
+
+#root {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.header-container {
+  position: relative;
+  width: 100%;
+  height: 40vh;             
+  overflow: hidden;
+}
+
+.fondo-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;       
+  z-index: 0;
+}
+
+.overlay-negro {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); 
+  z-index: 1;
+}
+
+.contenido-centro {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 2;
+}
+
+.nombre-app {
+  color: white;
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.slogan-app {
+  color: white;
+  font-size: 1rem;
+  margin: 10px;
+  padding: 1;
+}
+
+.linea-blanca {
+  margin: 5px auto 0;
+  width: 90%;
+  height: 2px;
+  background-color: white;
+  opacity: 0.55;
+  text-align: bottom;
+}
+
+.error{
+  padding: 10px;
+  color: white;
+  background-color: red;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 10px;
+}
